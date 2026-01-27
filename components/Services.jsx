@@ -1,7 +1,7 @@
 "use client"
 
 import React from 'react';
-import { Wind, Wrench, Home, Snowflake, Fan, Flame, Package, Microwave, Clock, CheckCircle, ExternalLink } from 'lucide-react';
+import { Wind, Wrench, Home, Snowflake, Fan, Flame, Package, Microwave, Clock, CheckCircle, ExternalLink, Droplets } from 'lucide-react';
 
 export default function Services() {
     const services = [
@@ -49,6 +49,11 @@ export default function Services() {
             icon: <Microwave size={32} />,
             title: "Microwave Oven Repair",
             description: "Specialized microwave repair service for all makes and models."
+        },
+        {
+            icon: <Droplets size={32} />,
+            title: "Water Geyser Repair",
+            description: "Professional geyser repair and installation for reliable hot water supply."
         }
     ];
 
@@ -126,7 +131,7 @@ export default function Services() {
                             </div>
 
                             <a
-                                href="#"
+                                href="/booking"
                                 className="block w-full bg-linear-to-r from-blue-600 to-green-500 text-white text-center px-6 py-3 md:px-8 md:py-5 rounded-full font-bold text-lg md:text-2xl hover:shadow-2xl transition-all transform hover:scale-105 mb-4"
                             >
                                 Book Service

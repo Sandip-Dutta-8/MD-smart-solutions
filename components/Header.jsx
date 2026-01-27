@@ -62,7 +62,7 @@ export default function Header() {
                             Contact
                         </a>
                         <a
-                            href="#"
+                            href="/booking"
                             className="bg-linear-to-r from-blue-600 to-green-500 text-white px-6 py-2 rounded-full hover:shadow-lg transition-all font-semibold"
                         >
                             Book Now
@@ -111,7 +111,7 @@ export default function Header() {
                                 Contact
                             </a>
                             <a
-                                href="#"
+                                href="/booking"
                                 className="bg-linear-to-r from-blue-600 to-green-500 text-white px-6 py-3 rounded-full text-center font-semibold"
                             >
                                 Book Now
